@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the spookiest Halloween events in town - haunted tours, houses, corn mazes, and more!">
+    <title>🎃 Haunted Halloween Events 2025</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Halloween Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&family=Eater&family=Butcherman&family=Metal+Mania&family=Special+Elite&display=swap" rel="stylesheet">
+    
+    <style>
+        /* View Transitions API Support */
+        @view-transition {
+            navigation: auto;
+        }
+
+        /* CSS Reset & Base */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --color-dark: #0a0a0a;
+            --color-darker: #000000;
+            --color-blood: #8B0000;
+            --color-orange: #ff6b1a;
+            --color-purple: #6a0dad;
+            --color-fog: rgba(169, 169, 169, 0.1);
+            --color-mist: rgba(255, 255, 255, 0.05);
+            --color-text: #e0e0e0;
+            --color-text-dim: #999;
+            --transition-speed: 0.3s;
+            
+            /* Fonts */
+            --font-creepy: 'Creepster', cursive;
+            --font-horror: 'Nosifer', cursive;
+            --font-drip: 'Eater', cursive;
+            --font-butcher: 'Butcherman', cursive;
+            --font-metal: 'Metal Mania', cursive;
+            --font-typewriter: 'Special Elite', cursive;
+        }
+
+        /* Respect User Motion Preferences */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(180deg, var(--color-darker) 0%, var(--color-dark) 50%, #1a0a0a 100%);
+            color: var(--color-text);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Spooky Background Effects */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 50%, rgba(138, 0, 0, 0.25) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(106, 13, 173, 0.2) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(255, 107, 26, 0.15) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        /* Additional animated background fog */
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 30%, rgba(138, 0, 0, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 70% 70%, rgba(106, 13, 173, 0.15) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: 0;
+            animation: fogDrift 20s ease-in-out infinite;
+        }
+        
+        @keyframes fogDrift {
+            0%, 100% { opacity: 0.5; transform: scale(1) translateY(0); }
+            50% { opacity: 0.8; transform: scale(1.1) translateY(-20px); }
+        }
+
+        /* Navigation Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--color-blood);
+            z-index: 1000;
+            transition: transform var(--transition-speed) ease;
+        }
+
+        .header.hidden {
+            transform: translateY(-100%);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-orange);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform var(--transition-speed) ease;
+            font-family: var(--font-creepy);
+            letter-spacing: 2px;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            animation: spin 20s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .logo i {
+                animation: none;
+            }
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: 2px solid var(--color-orange);
+            color: var(--color-orange);
+            font-size: 1.5rem;
+            padding: 0.5rem;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .nav-toggle:hover,
+        .nav-toggle:focus {
+            background: var(--color-orange);
+            color: var(--color-dark);
+            outline: 2px solid var(--color-orange);
+            outline-offset: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            color: var(--color-text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color var(--transition-speed) ease;
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-orange);
+            transition: width var(--transition-speed) ease;
+        }
+
+        .nav-link:hover,
+        .nav-link:focus {
+            color: var(--color-orange);
+            outline: none;
+        }
+
+        .nav-link:hover::after,
+        .nav-link:focus::after {
+            width: 100%;
+        }
+
+        /* Mobile Navigation */
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: rgba(10, 10, 10, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                border-bottom: 2px solid var(--color-blood);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: transform var(--transition-speed) ease, opacity var(--transition-speed) ease;
+                pointer-events: none;
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+
+            .nav-link {
+                font-size: 1.25rem;
+            }
+        }
+
+        /* Main Content */
+        main {
+            position: relative;
+            z-index: 1;
+            padding-top: 70px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        /* Hero Section with Video Background */
+        .hero {
+            text-align: center;
+            padding: 6rem 1rem;
+            position: relative;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+            z-index: -1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(10,10,10,0.7) 100%);
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-icon {
+            font-size: 5rem;
+            color: var(--color-orange);
+            margin-bottom: 1rem;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            color: var(--color-orange);
+            margin-bottom: 1rem;
+            text-shadow: 
+                0 0 20px rgba(255, 107, 26, 0.8),
+                0 0 40px rgba(139, 0, 0, 0.6),
+                3px 3px 10px rgba(0, 0, 0, 0.9);
+            animation: glow 2s ease-in-out infinite alternate;
+            font-family: var(--font-creepy);
+            letter-spacing: 3px;
+        }
+
+        @keyframes glow {
+            from { 
+                text-shadow: 
+                    0 0 20px rgba(255, 107, 26, 0.8),
+                    0 0 40px rgba(139, 0, 0, 0.6),
+                    3px 3px 10px rgba(0, 0, 0, 0.9);
+            }
+            to { 
+                text-shadow: 
+                    0 0 30px rgba(255, 107, 26, 1),
+                    0 0 50px rgba(139, 0, 0, 0.8),
+                    0 0 60px rgba(255, 107, 26, 0.5),
+                    3px 3px 10px rgba(0, 0, 0, 0.9);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hero h1,
+            .hero-icon {
+                animation: none;
+            }
+            
+            body::after {
+                animation: none;
+                opacity: 0.5;
+            }
+            
+            .float-icon {
+                animation: none;
+            }
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            color: var(--color-text-dim);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            font-family: var(--font-typewriter);
+            line-height: 1.8;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: linear-gradient(135deg, var(--color-blood) 0%, #b30000 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all var(--transition-speed) ease;
+            border: 2px solid var(--color-orange);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-cta:hover,
+        .hero-cta:focus {
+            background: linear-gradient(135deg, var(--color-orange) 0%, #ff8c42 100%);
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 107, 26, 0.5);
+            outline: 2px solid var(--color-orange);
+            outline-offset: 2px;
+        }
+
+        .hero-cta i {
+            font-size: 1.3rem;
+        }
+
+        /* Floating decorative icons */
+        .float-icon {
+            position: absolute;
+            color: var(--color-orange);
+            opacity: 0.4;
+            font-size: 4rem;
+            animation: float 8s ease-in-out infinite;
+            filter: drop-shadow(0 0 20px rgba(255, 107, 26, 0.6));
+        }
+
+        /* Top-left area - GHOST (3rd child) */
+        .float-icon:nth-child(3) {
+            top: 15%;
+            left: 12%;
+            animation-delay: 0s;
+        }
+
+        /* Top-right area - SKULL (4th child) */
+        .float-icon:nth-child(4) {
+            top: 20%;
+            right: 15%;
+            animation-delay: 1s;
+            animation-duration: 7s;
+        }
+
+        /* Middle-left area - SPIDER (5th child) */
+        .float-icon:nth-child(5) {
+            top: 52%;
+            left: 10%;
+            animation-delay: 2s;
+            animation-duration: 9s;
+        }
+
+        /* Middle-right area - WIZARD (6th child) */
+        .float-icon:nth-child(6) {
+            top: 48%;
+            right: 12%;
+            animation-delay: 1.5s;
+            animation-duration: 6s;
+        }
+        
+        /* Lower-left area - BONE (7th child) */
+        .float-icon:nth-child(7) {
+            bottom: 20%;
+            left: 15%;
+            animation-delay: 3s;
+            animation-duration: 10s;
+            font-size: 3.5rem;
+        }
+        
+        /* Lower-right area - BROOM (8th child) */
+        .float-icon:nth-child(8) {
+            bottom: 18%;
+            right: 18%;
+            animation-delay: 2.5s;
+            animation-duration: 8s;
+            font-size: 3.5rem;
+        }
+        
+        /* Bottom-left corner - PAW (9th child) */
+        .float-icon:nth-child(9) {
+            bottom: 5%;
+            left: 8%;
+            animation-delay: 4s;
+            animation-duration: 11s;
+            font-size: 3rem;
+        }
+        
+        /* Bottom-right corner - CROW (10th child) */
+        .float-icon:nth-child(10) {
+            bottom: 6%;
+            right: 10%;
+            animation-delay: 3.5s;
+            animation-duration: 9s;
+            font-size: 3rem;
+        }
+        
+        /* Hide some icons on smaller screens to reduce clutter */
+        @media (max-width: 768px) {
+            .float-icon:nth-child(7),
+            .float-icon:nth-child(8),
+            .float-icon:nth-child(9),
+            .float-icon:nth-child(10) {
+                display: none;
+            }
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            margin: 4rem 0 3rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: var(--color-orange);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-horror);
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+        }
+
+        .section-header p {
+            color: var(--color-text-dim);
+            font-size: 1.2rem;
+            font-family: var(--font-typewriter);
+        }
+
+        /* Events Grid */
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .event-card {
+            background: linear-gradient(135deg, rgba(26, 10, 10, 0.9) 0%, rgba(10, 10, 10, 0.95) 100%);
+            border: 1px solid rgba(255, 107, 26, 0.3);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all var(--transition-speed) ease;
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .event-card {
+                opacity: 1;
+                transform: none;
+                animation: none;
+            }
+        }
+
+        /* Stagger animation for cards */
+        .event-card:nth-child(1) { animation-delay: 0.1s; }
+        .event-card:nth-child(2) { animation-delay: 0.2s; }
+        .event-card:nth-child(3) { animation-delay: 0.3s; }
+        .event-card:nth-child(4) { animation-delay: 0.4s; }
+        .event-card:nth-child(5) { animation-delay: 0.5s; }
+        .event-card:nth-child(6) { animation-delay: 0.6s; }
+
+        .event-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-blood), var(--color-orange));
+            transform: scaleX(0);
+            transition: transform var(--transition-speed) ease;
+        }
+
+        .event-card:hover,
+        .event-card:focus-within {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--color-orange);
+            box-shadow: 0 15px 40px rgba(255, 107, 26, 0.4);
+        }
+
+        .event-card:hover::before,
+        .event-card:focus-within::before {
+            transform: scaleX(1);
+        }
+
+        .event-image-placeholder {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.4), rgba(255, 107, 26, 0.3));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: rgba(255, 107, 26, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .event-image-placeholder::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 107, 26, 0.5), transparent);
+            animation: shimmer 2.5s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .event-body {
+            padding: 2rem;
+        }
+
+        .event-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            color: var(--color-orange);
+        }
+
+        .event-card h3 {
+            font-size: 1.75rem;
+            color: var(--color-orange);
+            margin-bottom: 0.75rem;
+            font-family: var(--font-butcher);
+            letter-spacing: 1px;
+        }
+
+        .event-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            color: var(--color-text-dim);
+        }
+
+        .event-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .event-meta i {
+            color: var(--color-orange);
+        }
+
+        .event-card p {
+            color: var(--color-text);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .event-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--color-blood);
+            color: white;
+            padding: 0.875rem 1.75rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all var(--transition-speed) ease;
+            border: 2px solid transparent;
+        }
+
+        .event-link:hover,
+        .event-link:focus {
+            background: var(--color-orange);
+            border-color: var(--color-orange);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 107, 26, 0.5);
+            outline: 2px solid var(--color-orange);
+            outline-offset: 2px;
+        }
+
+        /* About Section with Image */
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+        .about-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.4), rgba(255, 107, 26, 0.3));
+            border-radius: 16px;
+            border: 3px solid var(--color-orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            color: rgba(255, 107, 26, 0.6);
+            box-shadow: 0 0 30px rgba(255, 107, 26, 0.3);
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .about-text .highlight {
+            color: var(--color-orange);
+            font-weight: 700;
+            font-size: 1.3rem;
+            display: block;
+            margin-top: 2rem;
+            text-align: center;
+            font-family: var(--font-creepy);
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(139, 0, 0, 0.2);
+            border: 2px solid var(--color-orange);
+            border-radius: 12px;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05);
+            background: rgba(255, 107, 26, 0.1);
+        }
+
+        .stat-icon {
+            font-size: 3rem;
+            color: var(--color-orange);
+            margin-bottom: 1rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--color-orange);
+            font-family: var(--font-metal);
+        }
+
+        .stat-label {
+            color: var(--color-text-dim);
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--color-blood);
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 3px solid var(--color-orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-speed) ease;
+            z-index: 999;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover,
+        .scroll-top:focus {
+            background: var(--color-orange);
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(255, 107, 26, 0.6);
+            outline: 2px solid var(--color-orange);
+            outline-offset: 2px;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(10, 10, 10, 0.95);
+            border-top: 3px solid var(--color-blood);
+            padding: 3rem 1rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--color-orange);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            font-family: var(--font-butcher);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--color-text-dim);
+            line-height: 2;
+            text-decoration: none;
+            transition: color var(--transition-speed) ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-section a:hover,
+        .footer-section a:focus {
+            color: var(--color-orange);
+            outline: 2px solid var(--color-orange);
+            outline-offset: 2px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links i {
+            color: var(--color-orange);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: var(--color-blood);
+            color: white;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            transition: all var(--transition-speed) ease;
+            border: 2px solid transparent;
+        }
+
+        .social-link:hover,
+        .social-link:focus {
+            background: var(--color-orange);
+            border-color: var(--color-orange);
+            transform: scale(1.15) rotate(5deg);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 107, 26, 0.3);
+            text-align: center;
+            color: var(--color-text-dim);
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design Enhancements */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 1rem;
+                min-height: 60vh;
+            }
+
+            .hero-icon {
+                font-size: 3.5rem;
+            }
+
+            .events-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .scroll-top {
+                bottom: 1rem;
+                right: 1rem;
+                width: 50px;
+                height: 50px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Skip to Content Link (Accessibility) */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-orange);
+            color: var(--color-dark);
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            font-weight: 700;
+            z-index: 10000;
+            border-radius: 0 0 8px 0;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to Content Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Header -->
+    <header class="header" role="banner">
+        <nav class="nav-container" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Haunted Halloween Events Home">
+                <i class="fa-solid fa-skull-crossbones" aria-hidden="true"></i>
+                <span>Haunted Events</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link"><i class="fa-solid fa-house-chimney"></i> Home</a></li>
+                <li><a href="#events" class="nav-link"><i class="fa-solid fa-ghost"></i> Events</a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-book-skull"></i> About</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <!-- Background Video (Placeholder - replace with actual video URL) -->
+            <video class="hero-video" autoplay loop muted playsinline poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Crect fill='%23000' width='1920' height='1080'/%3E%3C/svg%3E">
+                <!-- You would add actual video sources here -->
+                <!-- <source src="path-to-spooky-video.mp4" type="video/mp4"> -->
+            </video>
+            <div class="hero-overlay"></div>
+            
+            <!-- Floating Icons -->
+            <i class="fa-solid fa-ghost float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-skull float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-spider float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-hat-wizard float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-bone float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-broom float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-paw float-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-crow float-icon" aria-hidden="true"></i>
+            
+            <div class="hero-content">
+                <i class="fa-solid fa-jack-o-lantern hero-icon" aria-hidden="true"></i>
+                <h1 id="hero-title">HAUNTED HALLOWEEN</h1>
+                <p>Dare to experience the most terrifying haunted attractions in town. From spine-chilling tours to blood-curdling mazes, your nightmare awaits in the shadows...</p>
+                <a href="#events" class="hero-cta">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Browse Terrors</span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="container">
+            <div class="stats">
+                <div class="stat-card">
+                    <i class="fa-solid fa-users-between-lines stat-icon" aria-hidden="true"></i>
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Brave Visitors</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-location-dot stat-icon" aria-hidden="true"></i>
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Haunted Locations</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-face-fearful stat-icon" aria-hidden="true"></i>
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Screams Guaranteed</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-star stat-icon" aria-hidden="true"></i>
+                    <div class="stat-number">4.8/5</div>
+                    <div class="stat-label">Terror Rating</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="container" aria-labelledby="events-title">
+            <div class="section-header">
+                <h2 id="events-title">FRIGHTENING EVENTS</h2>
+                <p>Choose your terror... if you dare</p>
+            </div>
+
+            <div class="events-grid">
+                <!-- Event Card 1: Haunted House -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-house-chimney-crack" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-house-chimney-crack event-icon" aria-hidden="true"></i>
+                        <h3>Nightmare Manor</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 13-31</span>
+                            <span><i class="fa-solid fa-clock"></i> 7PM-12AM</span>
+                        </div>
+                        <p>Step into the abandoned Blackwood Manor where the spirits of its former residents still roam. Experience live actors, special effects, and terrifying encounters in this immersive haunted house experience.</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Nightmare Manor">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Event Card 2: Haunted Corn Maze -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-wheat-awn" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-wheat-awn event-icon" aria-hidden="true"></i>
+                        <h3>Maze of the Dead</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 6-31</span>
+                            <span><i class="fa-solid fa-clock"></i> 6PM-11PM</span>
+                        </div>
+                        <p>Get lost in 10 acres of twisted corn stalks where zombies, ghouls, and creatures of the night lurk around every corner. Can you find your way out before they find you?</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Maze of the Dead">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Event Card 3: Ghost Tour -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-person-walking" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-person-walking event-icon" aria-hidden="true"></i>
+                        <h3>Historic Ghost Walk</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 1-31</span>
+                            <span><i class="fa-solid fa-clock"></i> 8PM-10PM</span>
+                        </div>
+                        <p>Join our expert paranormal guides for a lantern-lit tour through the city's most haunted locations. Hear true tales of ghostly encounters and unexplained phenomena that will chill you to the bone.</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Historic Ghost Walk">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Event Card 4: Haunted Hayride -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-tractor" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-tractor event-icon" aria-hidden="true"></i>
+                        <h3>Terror Trail Hayride</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 12-31</span>
+                            <span><i class="fa-solid fa-clock"></i> 7PM-11PM</span>
+                        </div>
+                        <p>Board the haunted hayride through the dark woods where monsters and ghouls await. This 45-minute journey through terror features animatronics, live actors, and bone-chilling surprises.</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Terror Trail Hayride">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Event Card 5: Escape Room -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-dungeon" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-dungeon event-icon" aria-hidden="true"></i>
+                        <h3>Cursed Crypt Escape</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 1-31</span>
+                            <span><i class="fa-solid fa-clock"></i> 5PM-12AM</span>
+                        </div>
+                        <p>You and your team have 60 minutes to escape the cursed crypt before the ancient evil awakens. Solve puzzles, find clues, and work together... or be trapped forever in this horror-themed escape room.</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Cursed Crypt Escape">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Event Card 6: Horror Movie Marathon -->
+                <article class="event-card">
+                    <div class="event-image-placeholder">
+                        <i class="fa-solid fa-film" aria-hidden="true"></i>
+                    </div>
+                    <div class="event-body">
+                        <i class="fa-solid fa-film event-icon" aria-hidden="true"></i>
+                        <h3>Midnight Movie Massacre</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-calendar-days"></i> Every Friday</span>
+                            <span><i class="fa-solid fa-clock"></i> 12AM-4AM</span>
+                        </div>
+                        <p>Join fellow horror fans for a late-night marathon of classic slasher films and modern terror. Full concessions, themed cocktails (21+), and surprise guests. Not for the faint of heart!</p>
+                        <a href="#" class="event-link" aria-label="Learn more about Midnight Movie Massacre">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container" aria-labelledby="about-title">
+            <div class="section-header">
+                <h2 id="about-title">ABOUT OUR EVENTS</h2>
+                <p>Experience Halloween like never before</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image-placeholder">
+                    <i class="fa-solid fa-masks-theater" aria-hidden="true"></i>
+                </div>
+                <div class="about-text">
+                    <p>
+                        Welcome to the ultimate guide for Halloween thrills and chills! We've curated the most terrifying, exhilarating, and unforgettable haunted attractions in the area. Whether you're a horror enthusiast or just looking for some seasonal fun, our events offer something for every level of bravery.
+                    </p>
+                    <p>
+                        All our featured attractions prioritize safety while delivering maximum scares. Professional actors, state-of-the-art special effects, and immersive environments ensure an experience you won't forget. Parental guidance is recommended for guests under 13.
+                    </p>
+                    <p>
+                        From bone-chilling haunted houses to mysterious ghost tours, each experience is crafted to transport you into a world of terror and excitement. Our events run throughout October, giving you plenty of opportunities to face your fears.
+                    </p>
+                    <span class="highlight">
+                        <i class="fa-solid fa-triangle-exclamation"></i> Book early - These events sell out fast! <i class="fa-solid fa-triangle-exclamation"></i>
+                    </span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fa-solid fa-skull-crossbones"></i> Haunted Events</h3>
+                <p>Your premier source for spine-tingling Halloween attractions and experiences. Making memories and nightmares since 2015.</p>
+                <p style="margin-top: 1rem; color: var(--color-orange);">
+                    <i class="fa-solid fa-shield-halved"></i> Safety First, Scares Second
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#events"><i class="fa-solid fa-ghost"></i> Browse Events</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li><a href="#" aria-label="Frequently Asked Questions"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    <li><a href="#" aria-label="Safety Guidelines"><i class="fa-solid fa-heart-pulse"></i> Safety Guidelines</a></li>
+                </ul>
+            </div>
+            <div class="footer-section" id="contact">
+                <h3><i class="fa-solid fa-address-book"></i> Get in Touch</h3>
+                <p><i class="fa-solid fa-envelope"></i> info@haunted-events.com</p>
+                <p><i class="fa-solid fa-phone"></i> (555) 666-SCREAM</p>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Spooky Lane, LaFollette, TN</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Follow us on Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Follow us on Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Follow us on Twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Watch us on YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Join our Discord">
+                        <i class="fa-brands fa-discord"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Follow on TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p><i class="fa-solid fa-jack-o-lantern"></i> &copy; 2025 Haunted Halloween Events. All rights reserved. Have a spooktacular Halloween! <i class="fa-solid fa-ghost"></i></p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        'use strict';
+
+        // Check for View Transitions API support
+        const supportsViewTransitions = 'startViewTransition' in document;
+
+        // Navigation Toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        // Close mobile menu when clicking on a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.querySelector('.scroll-top');
+        let lastScrollTop = 0;
+        const header = document.querySelector('.header');
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            // Show/hide scroll to top button
+            if (scrollTop > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+
+            // Auto-hide header on scroll down
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.classList.add('hidden');
+            } else {
+                header.classList.remove('hidden');
+            }
+
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        }, { passive: true });
+
+        scrollTopBtn.addEventListener('click', () => {
+            if (supportsViewTransitions) {
+                document.startViewTransition(() => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            } else {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+        });
+
+        // Smooth scrolling for anchor links with View Transitions
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                
+                if (href === '#') return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                
+                if (target) {
+                    if (supportsViewTransitions) {
+                        document.startViewTransition(() => {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        });
+                    } else {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Intersection Observer for scroll-driven animations
+        if ('IntersectionObserver' in window) {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.event-card').forEach(card => {
+                observer.observe(card);
+            });
+        }
+
+        // Respect prefers-reduced-motion
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReducedMotion) {
+            document.querySelectorAll('.event-card').forEach(card => {
+                card.style.animation = 'none';
+                card.style.opacity = '1';
+                card.style.transform = 'none';
+            });
+        }
+
+        // Enhanced keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navToggle.focus();
+            }
+        });
+
+        // Focus trap for mobile menu
+        navMenu.addEventListener('keydown', (e) => {
+            if (!navMenu.classList.contains('active')) return;
+
+            const focusableElements = navMenu.querySelectorAll('a[href]');
+            const firstElement = focusableElements[0];
+            const lastElement = focusableElements[focusableElements.length - 1];
+
+            if (e.key === 'Tab') {
+                if (e.shiftKey && document.activeElement === firstElement) {
+                    e.preventDefault();
+                    lastElement.focus();
+                } else if (!e.shiftKey && document.activeElement === lastElement) {
+                    e.preventDefault();
+                    firstElement.focus();
+                }
+            }
+        });
+
+        // Log when loaded
+        window.addEventListener('load', () => {
+            console.log('🎃 Haunted Events loaded with MAXIMUM SPOOKINESS! 👻💀');
+        });
+    </script>
+</body>
+</html>
